@@ -1,0 +1,11 @@
+[
+  {
+    "policy_id": "policy_auto_ada",
+    "claim_type": "auto",
+    "amount_claimed": 1500,
+    "incident_date": "2024-06-01",
+    "filed_date": "2024-06-03",
+    "description": "Windshield replacement",
+    "severity": "low"
+  }
+]

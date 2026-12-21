@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "insurance-claims-analytics"
+version = "1.0.0"
+description = "Stdlib-only insurance claims operations and analytics platform"
+authors = [{ name = "Ammar" }]
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+insurance-claims = "insurance_claims_analytics.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
