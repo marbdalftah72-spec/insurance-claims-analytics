@@ -11,7 +11,7 @@ No third-party packages are required. Python 3.10+ is enough.
 ## Quick start
 
 ```bash
-cd project37-insurance-claims-analytics
+cd insurance-claims-analytics
 PYTHONPATH=src python3 -m insurance_claims_analytics demo
 PYTHONPATH=src python3 -m insurance_claims_analytics report
 PYTHONPATH=src python3 -m insurance_claims_analytics stats
